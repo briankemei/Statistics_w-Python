@@ -1,19 +1,17 @@
 # Statistics with Python — Bike Sharing Capstone
 
-## Research questions
+## Research question
 
-**Overall aim:** What drives bike-sharing demand, and how do those drivers change across working status, time of day, season, weather, and rider type?
+> **What drives bike-sharing demand, and how do those drivers differ between commuting (registered) and leisure (casual) riders across time of day, working status, season, and weather?**
 
-**Main research question:** Are casual and registered riders two different groups, leisure riders and commuters? How do their demand patterns across the day and between working and non-working days differ, and how do weather and season change those patterns?
+**Hypotheses**
 
-**Sub-questions and hypotheses**
-
-| | Question | Hypothesis | Data |
+| Area | What we test | Hypothesis | Data |
 |---|---|---|---|
-| **RQ1 Timing** | How does hourly demand change over the day on working vs. non-working days, for each rider type? | Registered demand has two peaks on working days (around 8am and 5pm). Casual demand has one peak in the early afternoon on both working and non-working days. | Hourly |
-| **RQ2 Composition** | How much does the mix of casual and registered riders change between working and non-working days, and across hours? | Casual riders make up a much larger share on non-working days and in the middle of the day. | Hourly + daily |
-| **RQ3 Sensitivity** | Do temperature, humidity, weather condition, and season affect the two groups by different amounts? | Casual demand reacts more strongly to bad weather and cold. Registered demand at commute times on working days reacts least. | Daily (main) + hourly |
-| **RQ4 Robustness** | Do the same patterns show up in every season and in both 2011 and 2012? | The two-group pattern holds even though overall demand grew between the years. | Both |
+| **Timing** | Hourly demand on working vs. non-working days, for each rider type | Registered demand has two peaks on working days (around 8am and 5pm). Casual demand has one peak in the early afternoon on both working and non-working days. | Hourly |
+| **Composition** | The mix of casual and registered riders by day type and hour | Casual riders make up a much larger share on non-working days and in the middle of the day. | Hourly + daily |
+| **Sensitivity** | How much temperature, humidity, weather condition, and season affect each group | Casual demand reacts more strongly to bad weather and cold. Registered demand at commute times on working days reacts least. | Daily (main) + hourly |
+| **Robustness** | Whether the patterns hold in every season and in both 2011 and 2012 | The commuter/leisure pattern holds even though overall demand grew between the years. | Both |
 
 **Definitions**
 - *Rider type:* `casual` vs. `registered` counts.
@@ -27,9 +25,9 @@
 
 **Notebook plan**
 1. `01_eda.ipynb`: hourly demand curves, casual share, data checks
-2. `02_timing_composition.ipynb`: RQ1, RQ2
-3. `03_sensitivity.ipynb`: RQ3
-4. `04_robustness.ipynb`: RQ4 and conclusions
+2. `02_timing_composition.ipynb`: timing and composition
+3. `03_sensitivity.ipynb`: sensitivity to weather and season
+4. `04_robustness.ipynb`: robustness checks and conclusions
 
 ## Data
 
